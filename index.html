@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coppo Lurie Consulting</title>
+<meta name="description" content="We help businesses turn technology into a competitive advantage — security, infrastructure, cloud services, automation, and product development.">
+<link rel="canonical" href="https://coppolurieconsulting.com/">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coppo Lurie Consulting">
+<meta property="og:description" content="Turn technology into a competitive advantage. Expertise and hands-on support to move forward with confidence.">
+<meta property="og:url" content="https://coppolurieconsulting.com/">
+<meta property="og:image" content="https://coppolurieconsulting.com/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  :root{
+    --navy:#12325c; --navy-deep:#0b1f3a; --blue:#1f8ae0; --blue-soft:#5cb3f0;
+    --ink:#13202f; --ink-soft:#4e5c6e; --ink-faint:#7b8694;
+    --paper:#ffffff; --paper-alt:#f4f7fb; --rule:#e0e7ef;
+    --max:68rem;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:1rem;top:1rem;z-index:20;background:#fff;padding:.6rem 1rem;border-radius:6px;border:1px solid var(--rule)}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--navy)}
+  .logo img{height:40px;width:auto}
+  .logo .wordmark{font-size:1.02rem;font-weight:720;letter-spacing:.02em;line-height:1.12;text-transform:uppercase}
+  .logo .wordmark span{color:var(--blue)}
+  .logo .wordmark em{display:block;font-style:normal;font-size:.62rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-faint);margin-top:.18rem}
+  nav ul{display:flex;align-items:center;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.9rem}
+  nav a{color:var(--ink-soft);text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent}
+  nav a:hover,nav a:focus{color:var(--navy);border-bottom-color:var(--blue)}
+  nav .btn{background:var(--blue);color:#fff;padding:.5rem 1rem;border-radius:7px;border:0;font-weight:570}
+  nav .btn:hover,nav .btn:focus{background:#1577c4;border-bottom-color:transparent}
+  @media (max-width:46rem){nav .hide-sm{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:var(--navy-deep);color:#fff;padding:6rem 0 11rem;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:url('img/hero.jpg') center 38%/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,.70) 0%,rgba(11,31,58,.80) 45%,rgba(11,31,58,.90) 100%)}
+  .hero .wrap{position:relative;z-index:2;max-width:46rem}
+  .hero .eyebrow{font-size:.74rem;letter-spacing:.17em;text-transform:uppercase;color:var(--blue-soft);font-weight:600;margin:0 0 1.1rem}
+  .hero h1{font-size:clamp(2.1rem,5.4vw,3.15rem);line-height:1.1;letter-spacing:-.028em;font-weight:680;margin:0 0 1.3rem}
+  .hero p{font-size:1.14rem;color:rgba(255,255,255,.84);margin:0 0 2.2rem;max-width:40rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.85rem}
+  .btn-primary,.btn-ghost{display:inline-block;padding:.8rem 1.6rem;border-radius:8px;text-decoration:none;font-weight:580;font-size:.98rem}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover,.btn-primary:focus{background:#1577c4}
+  .btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover,.btn-ghost:focus{border-color:#fff;background:rgba(255,255,255,.08)}
+
+  /* ---------- overlapping capability card ---------- */
+  .card-lift{position:relative;z-index:3;margin-top:-7rem;margin-bottom:4.5rem}
+  .capcard{background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(11,31,58,.16);padding:2.75rem 2rem;
+    display:grid;gap:2.25rem}
+  @media (min-width:52rem){.capcard{grid-template-columns:repeat(4,1fr);padding:3rem 2.5rem;gap:2.5rem}}
+  .cap{text-align:center}
+  .cap svg{margin:0 auto .9rem;display:block;color:var(--blue)}
+  .cap h3{font-size:.97rem;font-weight:640;margin:0 0 .5rem;letter-spacing:-.005em}
+  .cap p{font-size:.9rem;color:var(--ink-soft);margin:0;line-height:1.55}
+
+  /* ---------- sections ---------- */
+  section{padding:4.5rem 0}
+  section.tint{background:var(--paper-alt);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .sec-head{font-size:.74rem;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);font-weight:600;margin:0 0 .9rem}
+  .sec-title{font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-.022em;font-weight:660;margin:0 0 1rem;max-width:30rem}
+  .sec-intro{color:var(--ink-soft);max-width:42rem;margin:0 0 2.75rem}
+
+  .svc{display:grid;gap:1.25rem}
+  @media (min-width:48rem){.svc{grid-template-columns:1fr 1fr}}
+  .svc article{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:1.75rem}
+  section.tint .svc article{background:#fff}
+  .svc .num{font-size:.72rem;letter-spacing:.14em;color:var(--blue);font-weight:650;margin:0 0 .6rem}
+  .svc h3{font-size:1.12rem;font-weight:640;margin:0 0 .5rem;letter-spacing:-.012em}
+  .svc p{color:var(--ink-soft);margin:0;font-size:.97rem}
+
+  /* ---------- feature ---------- */
+  .feature{display:grid;gap:2.5rem;align-items:center}
+  @media (min-width:52rem){.feature{grid-template-columns:1fr 1fr;gap:3.5rem}}
+  .feature img{border-radius:14px;box-shadow:0 14px 38px rgba(11,31,58,.14)}
+  .feature p{color:var(--ink-soft)}
+  .feature ul{margin:1.25rem 0 0;padding:0;list-style:none}
+  .feature li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.97rem}
+  .feature li::before{content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;background:var(--blue)}
+
+  /* ---------- people ---------- */
+  .people{display:grid;gap:2.5rem}
+  @media (min-width:50rem){.people{grid-template-columns:1fr 1fr;gap:3rem}}
+  .pers{display:flex;gap:1.25rem;align-items:flex-start}
+  .pers .shot{flex:0 0 94px;width:94px;height:94px;border-radius:50%;overflow:hidden;background:#fff;border:1px solid var(--rule)}
+  .pers .shot img{width:100%;height:100%;object-fit:cover}
+  .pers h3{font-size:1.08rem;font-weight:645;margin:0 0 .2rem}
+  .pers .role{color:var(--blue);font-size:.84rem;font-weight:580;margin:0 0 .7rem}
+  .pers p.bio{color:var(--ink-soft);font-size:.95rem;margin:0 0 .7rem}
+  .pers a{font-size:.9rem;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+  .pers a:hover,.pers a:focus{border-bottom-color:var(--ink)}
+
+  /* ---------- CTA band ---------- */
+  .band{background:var(--navy-deep);color:#fff;padding:3.5rem 0}
+  .band .wrap{display:flex;flex-wrap:wrap;gap:1.75rem;align-items:center;justify-content:space-between}
+  .band h2{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.022em;font-weight:660;margin:0 0 .5rem;max-width:30rem}
+  .band p{margin:0;color:rgba(255,255,255,.76);max-width:34rem}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;gap:1.25rem;margin-top:2rem}
+  @media (min-width:44rem){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+  .contact-grid div{border:1px solid var(--rule);border-radius:12px;padding:1.4rem}
+  .contact-grid .lbl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 .45rem}
+  .contact-grid a{color:var(--ink);text-decoration:none;font-weight:560;border-bottom:1px solid var(--rule);word-break:break-word}
+  .contact-grid a:hover,.contact-grid a:focus{border-bottom-color:var(--blue)}
+
+  footer{border-top:1px solid var(--rule);padding:2.75rem 0 3.5rem;font-size:.86rem;color:var(--ink-faint)}
+  .footmark{width:190px;height:auto;margin:0 0 1.5rem;opacity:.9}
+  footer p{margin:0 0 .5rem}
+  footer a{color:var(--ink-soft)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="/" aria-label="Coppo Lurie Consulting, home">
+      <img src="img/mark.png" alt="" width="40" height="45">
+      <span class="wordmark">Coppo <span>Lurie</span><em>Consulting</em></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li class="hide-sm"><a href="#services">Services</a></li>
+        <li class="hide-sm"><a href="#approach">Approach</a></li>
+        <li class="hide-sm"><a href="#about">About</a></li>
+        <li><a class="btn" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Technology consulting</p>
+      <h1>Turn technology into a competitive advantage.</h1>
+      <p>Whether the challenge involves security, infrastructure, cloud services, automation, or product development, we provide the expertise and hands-on support needed to move forward with confidence.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="#services">Explore services</a>
+        <a class="btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap card-lift">
+    <div class="capcard">
+      <div class="cap">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.2-2.9 7.9-7 9-4.1-1.1-7-4.8-7-9V6z"/><path d="M9.2 12.2l1.9 1.9 3.7-3.9"/></svg>
+        <h3>Security &amp; Risk</h3>
+        <p>Endpoint and identity hardening, cloud security posture, and remediation your team can actually sustain.</p>
+      </div>
+      <div class="cap">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 18.5h9.2a3.8 3.8 0 00.5-7.6 5.6 5.6 0 00-10.7-1.6 4.1 4.1 0 001 9.2z"/></svg>
+        <h3>Cloud &amp; Infrastructure</h3>
+        <p>Migration and modernization planned around how your business actually runs, not a reference diagram.</p>
+      </div>
+      <div class="cap">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6.5" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="17.5" r="2.2"/><path d="M8.2 6.5h4.3a3.3 3.3 0 013.3 3.3v.1M8.2 17.5h4.3a3.3 3.3 0 003.3-3.3v-.1"/></svg>
+        <h3>Automation &amp; AI</h3>
+        <p>Agentic workflows and AI adoption aimed at real outcomes, with the guardrails to deploy them safely.</p>
+      </div>
+      <div class="cap">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l7.3 4.2v8.4L12 20.4 4.7 16.2V7.8z"/><path d="M4.9 7.7L12 11.9l7.1-4.2M12 11.9v8.4"/></svg>
+        <h3>Product &amp; Go-to-Market</h3>
+        <p>Roadmaps, product management, and launch planning from someone who has shipped and sold the work.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="sec-head">Services</p>
+      <h2 class="sec-title">Four ways we work together.</h2>
+      <p class="sec-intro">Most engagements start small and grow. We'd rather prove the value on something narrow than sell you a year of work you haven't seen the shape of yet.</p>
+      <div class="svc">
+        <article>
+          <p class="num">01</p>
+          <h3>Assessment</h3>
+          <p>A short, focused engagement that tells you where you stand and what to do first. You get a prioritized plan with real tradeoffs, not a slide deck that restates your own org chart.</p>
+        </article>
+        <article>
+          <p class="num">02</p>
+          <h3>Implementation</h3>
+          <p>Hands-on delivery alongside your team. We do the work with your people rather than around them, so the knowledge stays in the building after we leave.</p>
+        </article>
+        <article>
+          <p class="num">03</p>
+          <h3>Advisory</h3>
+          <p>Ongoing strategic guidance for teams without a dedicated technology leader. A regular cadence, direct access, and a straight answer when you need one.</p>
+        </article>
+        <article>
+          <p class="num">04</p>
+          <h3>Enablement</h3>
+          <p>Training, documentation, and process so your team can confidently run what we build together. The goal is for you to need us less over time, not more.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="tint">
+    <div class="wrap feature">
+      <div>
+        <p class="sec-head">Approach</p>
+        <h2 class="sec-title">Two decades of doing the work, not just advising on it.</h2>
+        <p>Our experience spans startups, small businesses, and global enterprises, including 14 years at Microsoft helping some of the world's most complex organizations adopt and optimize technology. We've also built and launched our own products, which changes how we advise on yours.</p>
+        <ul>
+          <li>Plain answers about what's worth doing and what isn't</li>
+          <li>Plans sized to your team, your budget, and your risk tolerance</li>
+          <li>Hands on the keyboard, not just hands on a whiteboard</li>
+          <li>Knowledge transfer built into every engagement</li>
+        </ul>
+      </div>
+      <img src="img/approach.jpg" alt="" width="1200" height="900">
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="sec-head">About us</p>
+      <h2 class="sec-title">Who you'll be working with.</h2>
+      <p class="sec-intro">Coppo Lurie Consulting is a two-partner practice. You work directly with us, not with a bench of people you've never met.</p>
+      <div class="people">
+        <div class="pers">
+          <div class="shot"><img src="img/joe.png" alt="Joe Lurie" width="94" height="94"></div>
+          <div>
+            <h3>Joe Lurie</h3>
+            <p class="role">Founding Partner &middot; Technical Consultant</p>
+            <p class="bio">More than two decades across technical consulting, solution architecture, technical sales, technical marketing, and product management, including 14 years at Microsoft. Joe combines strategic business thinking with hands-on product development, and is a frequent presenter at executive briefings and industry events.</p>
+            <a href="mailto:Joe.Lurie@lurielabs.com">Joe.Lurie@lurielabs.com</a>
+          </div>
+        </div>
+        <div class="pers">
+          <div class="shot"><img src="img/evelyn.png" alt="Evelyn Coppo Lurie" width="94" height="94"></div>
+          <div>
+            <h3>Evelyn Coppo Lurie</h3>
+            <p class="role">Founding Partner &middot; Director of Operations</p>
+            <p class="bio">Evelyn is the organizational backbone of the practice, keeping projects, communications, and day-to-day operations on track. Her commitment to planning, responsiveness, and attention to detail is what makes every client engagement run smoothly from first call to handoff.</p>
+            <a href="mailto:Evelyn.Lurie@lurielabs.com">Evelyn.Lurie@lurielabs.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <div>
+        <h2>Ready to move forward with confidence?</h2>
+        <p>Tell us what you're working on. We'll tell you honestly whether we're the right help for it.</p>
+      </div>
+      <a class="btn-primary" href="#contact">Start a conversation</a>
+    </div>
+  </div>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="sec-head">Contact</p>
+      <h2 class="sec-title">Get in touch.</h2>
+      <p class="sec-intro">Send a note describing the challenge and we'll get back to you with next steps.</p>
+      <div class="contact-grid">
+        <div>
+          <p class="lbl">General</p>
+          <a href="mailto:contact@lurielabs.com">contact@lurielabs.com</a>
+        </div>
+        <div>
+          <p class="lbl">Joe Lurie</p>
+          <a href="mailto:Joe.Lurie@lurielabs.com">Joe.Lurie@lurielabs.com</a>
+        </div>
+        <div>
+          <p class="lbl">Evelyn Coppo Lurie</p>
+          <a href="mailto:Evelyn.Lurie@lurielabs.com">Evelyn.Lurie@lurielabs.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="footmark" src="img/logo.png" alt="Coppo Lurie Consulting" width="200">
+    <p>Coppo Lurie Consulting is a DBA of <a href="https://lurielabs.com">Lurie Labs, LLC</a>.</p>
+    <p>&copy; 2026 Lurie Labs, LLC. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
