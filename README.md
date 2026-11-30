@@ -27,16 +27,12 @@ preview environment: a push to `main` is immediately public.
 | `img/joe.png`       | Headshot, About section          | 94 px circle, `object-fit`     |
 | `img/evelyn.png`    | Headshot, About section          | 94 px circle, `object-fit`     |
 | `img/hero.jpg`      | Hero background (boardroom)      | 1600×977, under a navy gradient |
-| `img/approach.jpg`  | **PLACEHOLDER** Approach section | replace, ~1200×900, landscape  |
 | `favicon.ico`       | Browser tab icon                 | generated from the monogram    |
 
-`img/approach.jpg` is still a generated navy graphic, not a photograph.
-Overwrite it at the same path and the layout picks it up with no markup changes.
 The hero sits under a dark navy gradient, so a photo with a calm, uncluttered
 area behind the headline works best.
 
 ## Still to do
 
-- Replace `img/approach.jpg` with real photography
 - Point IONOS DNS at GitHub Pages, and enable Pages on `main` / root
 - Review the drafted services and approach copy

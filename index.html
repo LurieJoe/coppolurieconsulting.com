@@ -86,14 +86,15 @@
   .svc h3{font-size:1.12rem;font-weight:640;margin:0 0 .5rem;letter-spacing:-.012em}
   .svc p{color:var(--ink-soft);margin:0;font-size:.97rem}
 
-  /* ---------- feature ---------- */
-  .feature{display:grid;gap:2.5rem;align-items:center}
-  @media (min-width:52rem){.feature{grid-template-columns:1fr 1fr;gap:3.5rem}}
-  .feature img{border-radius:14px;box-shadow:0 14px 38px rgba(11,31,58,.14)}
-  .feature p{color:var(--ink-soft)}
-  .feature ul{margin:1.25rem 0 0;padding:0;list-style:none}
-  .feature li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.97rem}
-  .feature li::before{content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;background:var(--blue)}
+  /* ---------- two-column text block ---------- */
+  .sec-title.wide{max-width:40rem}
+  .twocol{display:grid;gap:1.75rem;margin-top:2.25rem}
+  @media (min-width:52rem){.twocol{grid-template-columns:1fr 1fr;gap:4rem;align-items:start}}
+  .twocol > p{color:var(--ink-soft);margin:0;font-size:1.04rem;line-height:1.7}
+  .twocol ul{margin:0;padding:0;list-style:none}
+  .twocol li{position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--ink);font-size:1rem}
+  .twocol li:last-child{margin-bottom:0}
+  .twocol li::before{content:"";position:absolute;left:0;top:.58em;width:.52rem;height:.52rem;border-radius:50%;background:var(--blue)}
 
   /* ---------- people ---------- */
   .people{display:grid;gap:2.5rem}
@@ -217,11 +218,11 @@
   </section>
 
   <section id="approach" class="tint">
-    <div class="wrap feature">
-      <div>
-        <p class="sec-head">Approach</p>
-        <h2 class="sec-title">Two decades of doing the work, not just advising on it.</h2>
-        <p>Our experience spans startups, small businesses, and global enterprises, including 14 years at Microsoft helping some of the world's most complex organizations adopt and optimize technology. We've also built and launched our own products, which changes how we advise on yours.</p>
+    <div class="wrap">
+      <p class="sec-head">Approach</p>
+      <h2 class="sec-title wide">Decades of doing the work, not just advising on it.</h2>
+      <div class="twocol">
+        <p>Our experience spans startups, small businesses, and global enterprises, including 14 years at Microsoft helping some of the world's most complex organizations adopt and optimize technology. We've also built and launched our own products, which changes how we advise on yours &mdash; we know what it takes to get something shipped, not just specified.</p>
         <ul>
           <li>Plain answers about what's worth doing and what isn't</li>
           <li>Plans sized to your team, your budget, and your risk tolerance</li>
@@ -229,7 +230,6 @@
           <li>Knowledge transfer built into every engagement</li>
         </ul>
       </div>
-      <img src="img/approach.jpg" alt="" width="1200" height="900">
     </div>
   </section>
 
